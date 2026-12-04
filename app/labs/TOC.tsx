@@ -18,6 +18,7 @@ const LINKS = [
   { id: "wd-book-ch3-link", label: "Book Ch3", href: "https://kambaz.dev/book/ch3", match: () => false },
   { id: "wd-book-ch4-link", label: "Book Ch4", href: "https://kambaz.dev/book/ch4", match: () => false },
   { id: "wd-book-ch5-link", label: "Book Ch5", href: "https://kambaz.dev/book/ch5", match: () => false },
+  { id: "wd-client-github", label: "Client GitHub", href: "https://github.com/SidK2301/webdev-client", match: () => false },
   { id: "wd-server-github", label: "Server GitHub", href: "https://github.com/SidK2301/webdev-server", match: () => false },
 ];
 const activeStyle = {
