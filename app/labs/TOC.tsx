@@ -12,6 +12,7 @@ const LINKS = [
   { id: "wd-lab3-link", label: "Lab 3", href: "/labs/lab3", match: matchesLab("/labs/lab3") },
   { id: "wd-lab4-link", label: "Lab 4", href: "/labs/lab4", match: matchesLab("/labs/lab4") },
   { id: "wd-lab5-link", label: "Lab 5", href: "/labs/lab5", match: matchesLab("/labs/lab5") },
+  { id: "wd-lab6-link", label: "Lab 6", href: "/labs/lab6", match: matchesLab("/labs/lab6") },
   { id: "wd-kambaz-link", label: "Kambaz", href: "/dashboard", match: () => false },
   { id: "wd-toc-book-link", label: "Chapter 1", href: "/book/ch1", match: () => false },
   { id: "wd-book-ch3-link", label: "Book Ch3", href: "https://kambaz.dev/book/ch3", match: () => false },

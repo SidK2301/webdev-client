@@ -33,6 +33,8 @@ export default function Labs() {
           </Link>
         </li>
 
+        <li><Link href="/labs/lab6">Lab 6</Link></li>
+
         <li>
           <a href="https://github.com/SidK2301/webdev-client" id="wd-github" target="_blank" rel="noreferrer">
             GitHub

@@ -10,6 +10,7 @@ export default function AccountNavigation() {
   const { currentUser } = useAccount();
   const links = currentUser ? [
     { href: "/account/profile", id: "wd-account-profile-link", label: "Profile" },
+    ...(currentUser.role === "ADMIN" ? [{ href: "/account/users", id: "wd-account-users-link", label: "Users" }] : []),
   ] : [
     { href: "/account/signin", id: "wd-account-signin-link", label: "Sign in" },
     { href: "/account/signup", id: "wd-account-signup-link", label: "Sign up" },
